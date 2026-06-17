@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Password Security Manager</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <div class="shield">
+            <i class="fas fa-shield-alt" id="shield"></i>
+        </div>
+
+        <h1>Password Security Manager</h1>
+
+        <div class="input-group">
+            <input type="password" id="password" placeholder="Enter Password">
+            <button id="toggleBtn">Show</button>
+            <button id="clearBtn">Clear</button>
+        </div>
+
+        <div class="meter">
+            <div id="strengthBar"></div>
+        </div>
+
+        <h2 id="strengthText">Strength: -</h2>
+
+        <div class="score">
+            Security Score:
+            <span id="score">0</span>/100
+        </div>
+
+        <div class="crack-time">
+            Crack Time:
+            <span id="crackTime">0 Seconds</span>
+        </div>
+
+        <div class="analysis">
+            <h3>Security Analysis</h3>
+
+            <p id="lengthCheck">❌ Length</p>
+            <p id="upperCheck">❌ Uppercase</p>
+            <p id="lowerCheck">❌ Lowercase</p>
+            <p id="numberCheck">❌ Number</p>
+            <p id="specialCheck">❌ Special Character</p>
+            <p id="repeatCheck">❌ Repeated Pattern</p>
+            <p id="dictionaryCheck">❌ Dictionary Word</p>
+
+        </div>
+
+        <div class="suggestions">
+            <h3>Password Suggestions</h3>
+            <div id="suggestions"></div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
